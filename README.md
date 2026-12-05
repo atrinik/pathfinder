@@ -131,7 +131,7 @@ a canceled request stops its plan.
 
 ## Build and run
 
-Go 1.26.9 (see `.go-version`) is the only build requirement.
+Go 1.26.11 (see `.go-version`) is the only build requirement.
 
 ```sh
 go build ./cmd/pathfinderd ./cmd/atlas
