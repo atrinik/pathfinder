@@ -1,6 +1,6 @@
 module github.com/atrinik/pathfinder
 
-go 1.26.9
+go 1.26.11
 
 require (
 	google.golang.org/grpc v1.84.0
